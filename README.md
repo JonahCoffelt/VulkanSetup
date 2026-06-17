@@ -1,6 +1,8 @@
 # Vulkan Project
 Cross-platform vulkan project example
 
+![Example Image](images/example.png)
+
 ---
 
 # Building Process
